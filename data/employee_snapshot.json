@@ -1,19 +1,19 @@
 {
-  "captured_on": "2026-11-30 14:14",
+  "captured_on": "2026-12-07 14:00",
   "package": "com.moveinsync.ets",
   "title": "MoveInSync",
   "developer": "MoveInSync: Enabling Hybrid Workplaces",
-  "score": 4.642883,
-  "ratings": 116594,
-  "reviews": 23883,
+  "score": 4.640614,
+  "ratings": 116735,
+  "reviews": 23903,
   "histogram_1_to_5": [
-    7424,
-    862,
-    1174,
-    6998,
-    100131
+    7519,
+    864,
+    1197,
+    6883,
+    100267
   ],
   "installs": "1,000,000+",
-  "version": "12.23.0",
+  "version": "12.24.0",
   "updated": 1795629925
 }

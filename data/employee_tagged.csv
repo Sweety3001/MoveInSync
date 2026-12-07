@@ -1,4 +1,17 @@
 reviewId,at,score,content,thumbsUpCount,reviewCreatedVersion,appVersion,replyContent,repliedAt,tag1,tag2,trigger,owner
+1b6f253c-bd35-4fe2-a3f6-cae042aca437,2026-12-05 08:21:27,1,forcing me to rate the driver,0,12.24.0,12.24.0,,,LATE,,during_pickup,Ops
+3b36b9fd-351a-45cd-bd43-b2bd73dc99d5,2026-12-03 03:46:22,1,"every time it's asking me to rate, without rating you won't be able to do anything",0,12.23.0,12.23.0,,,RATEPROMPT,,after_ride,Product
+49e64741-1ef8-4c30-98ce-9c940d9f7986,2026-12-03 02:55:41,1,"During most of my rides, drivers are continuously talking on their phones throughout the entire journey. Alongside this distraction, I have repeatedly experienced careless driving and a complete lack of lane discipline, which puts passengers at unnecessary risk. ​Commuter safety should be a top priority. I urge you to investigate this issue promptly, enforce strict no-phone-usage and road safety policies with your driver partners, and implement regular monitoring.",0,12.24.0,12.24.0,,,LATE,SAFETY,during_pickup,Ops
+9f56e9e0-3f04-47e6-9357-e55251bd1b94,2026-12-02 14:00:50,1,"I want to at what time i have canceled the booking, my company is charging even though i cancel few days before the ride and i have no proof.",0,12.24.0,12.24.0,,,BOOKING,,at_booking,Eng
+5ea36143-89f1-4212-bf59-257425ebf685,2026-12-02 05:29:51,1,for an app with a million+ downloads it runs slower than a game made by a solo developer running on user donations with servers heated up. in fact I think move-in sync might be more unresponsive and slow than Zombies in plants vs zombies attacked by a snow pea with an iceberg lettuce spammed every 15 seconds.,0,12.24.0,12.24.0,,,CRASH,,none,Eng
+c5d7d56f-4e52-47c6-b160-21f4ccf339ac,2026-12-02 05:00:04,1,told everytime not a user & automatically cancelled all ride,0,12.24.0,12.24.0,,,BOOKING,,at_booking,Eng
+277ead39-b152-4413-b003-07f35c64f25d,2026-12-02 03:49:35,1,"dont receive otp neither on phone, whatspp or email",0,12.21.0,12.21.0,,,LOGIN,,at_login,Eng
+d63868ad-9776-4781-a7ad-9ad8baad1dc7,2026-12-02 02:08:04,3,"recently, the app is pick up location incorrectly.",0,12.24.0,12.24.0,,,ROUTING,ETA,none,Eng
+39e41f94-3f23-4312-a73b-556f4d454643,2026-12-01 17:08:43,1,"Poor Service, fussy loggings and drops, unsuportive customer care executive. Bad Management",0,12.22.0,12.22.0,,,SUPPORT,,none,Ops
+e436fde1-3b4a-4a50-9aec-dec74d94950d,2026-12-01 15:27:28,1,worst app ever Always have issues Map won't sync Most of the time errors out Automated messages never sync when boarding and deboarding,0,12.23.0,12.23.0,,,ETA,CRASH,during_trip,Eng
+83febdcb-c401-47b6-a777-1dce8024e327,2026-12-01 05:27:43,1,"Worst Service Provider, super worst app every time just moving and moving. have already updated it many times.",0,12.12.3,12.12.3,,,UNCLEAR,,none,Unclear
+ed77252c-865f-4800-b23e-368181198343,2026-11-30 11:22:18,2,why the estimated time is not showing in the application,0,12.22.0,12.22.0,,,LATE,,during_pickup,Ops
+6bb622a9-b384-41c9-96df-a19a1a7d98eb,2026-11-30 07:48:05,1,I am unable to track the my cab,0,,,,,ETA,,during_trip,Eng
 7840d37b-76a0-4848-9462-15f09a88881b,2026-11-28 05:55:52,1,utter nonsense,0,12.23.0,12.23.0,,,UNCLEAR,,none,Unclear
 c8c6b51a-2261-4108-9a53-5846660b889c,2026-11-27 00:12:45,2,different drivers every time makes a troublesome if your Google coordinates are even a little dicey,0,12.23.0,12.23.0,,,LATE,,during_pickup,Ops
 16efc720-0c16-4984-a9ef-46924db7d48f,2026-11-26 19:11:22,1,the agreement appears each time when we the application starts.,0,12.20.0,12.20.0,,,UI,,none,Product
@@ -7,7 +20,7 @@ ece63259-c871-41ba-8217-c835fc9c3dfc,2026-11-24 21:28:17,3,"The location is not 
 b19ecb34-258b-478e-b9d0-8ad1c1ea6df0,2026-11-21 23:24:34,1,"The app appears to be heavily biased towards drivers. No action is taken against drivers even when passengers raise complaints through the app. Most of the features seem designed to benefit drivers, while passenger concerns and grievances are consistently ignored.",0,12.0,12.0,,,LATE,SUPPORT,during_pickup,Ops
 04d40462-f4c8-49c5-95f4-55cb92127012,2026-11-21 14:07:43,1,"facing issue with app, auto closing after opening",0,,,,,OTHER,,none,Unclear
 658b61e5-c584-4e01-b6e5-d1b38c13bbe9,2026-11-20 03:19:48,1,"I have been trying to receive the OTP via email or phone number for the past 3 days, but I haven't received it.",0,12.22.0,12.22.0,,,LOGIN,,at_login,Eng
-94e458f1-8b57-4818-9897-6b2b74423779,2026-11-18 16:04:12,1,"application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",3,12.22.0,12.22.0,,,CRASH,,none,Eng
+94e458f1-8b57-4818-9897-6b2b74423779,2026-11-18 16:04:12,1,"application not working, while I am trying to open this app in my phone application will auto close instead of this app all applications work perfectly many time I reinstall this app and restart my phone change all settings and give all permission but don't know why this is happening.",4,12.22.0,12.22.0,,,CRASH,,none,Eng
 24e5124e-0a01-4973-bba1-838cb9a99377,2026-11-18 11:05:27,1,not able to login. not getting otp on mobile text or whatsapp or email. how can i use it??,0,,,,,LOGIN,,at_login,Eng
 ccefa0e6-b497-4d49-a74c-aa168bd6200d,2026-11-17 18:46:50,1,very bad 43 days ofter payment pay 16 trips shortage i completed 36 trips but showing 20 trips bill was low total 12800 paid I ask acounts but data was chek 15 take time driver spend pocket money bill was stucked suffer every driver s i evernoth work trip shets but take time very worest,0,12.18.1,12.18.1,,,LATE,CRASH,during_pickup,Ops
 feb14ac3-6533-4b2d-aaa6-b9f85d252be1,2026-11-16 14:21:22,2,The cab icon is somewhere else and the actual location of the cab is somewhere else. How are we supposed to track our ride like this?,0,12.22.0,12.22.0,,,UI,LATE,none,Product
@@ -72,7 +85,7 @@ f9556b52-cb5b-4c5b-a4ff-48268933c426,2026-10-20 15:41:29,1,"worst service ever i
 7a6441a0-2383-4dd7-83f7-8d54c4af8111,2026-10-16 14:05:49,1,"outdated app, it sucks.",0,12.20.0,12.20.0,,,UNCLEAR,,none,Unclear
 f7ae1a95-7a1f-4e35-925f-7ff1a99f6922,2026-10-16 12:24:45,1,"Worst app ever to commute, the location of cabs are not updated correctly most of the time, and gets updated at the very last moment, making it very hard to track. Also, the helpline/customer service related to it just totally disaster - I would personally have given them a negative rating if possible, never supportive, just long ongoing unsatisfactory calls and overall making a very bad travel experience.",2,12.19.0,12.19.0,,,ETA,SUPPORT,after_update,Eng
 98e23f68-0bc5-4f66-a488-bfbade071ffa,2026-10-15 19:37:46,3,app needs to allow option to change office sites,0,12.20.0,12.20.0,,,REQUEST,,none,Product
-1b66b570-b9c5-4255-ab0d-4a990166868c,2026-10-15 12:57:32,1,terrible app!!! asking me to rate my ride experience a week ago and can't cancel it. I don't want to rate the driver or my ride experience. If I wanted to I already rated the driver as soon as I get of the van. Now it wont let me navigate to other page to check my booking.,0,12.20.0,12.20.0,This doesn't seem right. We want to take a closer look at this for you. Please send a note to app@moveinsync.com so we can connect.,2022-09-15 09:41:43,BOOKING,LATE,at_booking,Eng
+1b66b570-b9c5-4255-ab0d-4a990166868c,2026-10-15 12:57:32,1,terrible app!!! asking me to rate my ride experience a week ago and can't cancel it. I don't want to rate the driver or my ride experience. If I wanted to I already rated the driver as soon as I get of the van. Now it wont let me navigate to other page to check my booking.,1,12.20.0,12.20.0,This doesn't seem right. We want to take a closer look at this for you. Please send a note to app@moveinsync.com so we can connect.,2022-09-15 09:41:43,BOOKING,LATE,at_booking,Eng
 7a38f29a-9c71-42bd-b607-332450fd253c,2026-10-15 11:47:01,1,WORST WORST WORST SERVICE,1,12.20.0,12.20.0,,,UNCLEAR,,none,Unclear
 7c2e8168-8faa-4d75-aba6-b41a962896fc,2026-10-14 23:52:48,1,worst drivers,0,,,,,UNCLEAR,,none,Unclear
 96da1c30-55db-4a2e-9cf4-3eef9606f693,2026-10-14 23:37:09,3,too many a times asks for confirmation after once form filled then too 😂,0,12.20.0,12.20.0,,,OTHER,,none,Unclear
@@ -446,7 +459,6 @@ b92d01c5-c6f8-4687-8960-58262bf4037a,2026-05-31 23:00:31,1,"What a mediocrity, n
 8d64c7f3-7703-46d3-94c9-9860bab42597,2026-05-29 12:13:08,1,"Not really helpful, really time consuming and really not user-friendly",0,12.12.3,12.12.3,,,UI,,none,Product
 288dfb0e-070c-4b36-a624-f22cd76bc386,2026-05-28 16:53:15,1,not getting the otp to login. i mailed their customer support team multiple times but still no response. very disappointed,1,12.12.3,12.12.3,,,LOGIN,SUPPORT,at_login,Eng
 e4c92f6c-f60a-454b-a3a3-881f9183ee12,2026-05-28 10:32:23,1,helpdesk line is not working,0,,,,,SUPPORT,CRASH,none,Ops
-83febdcb-c401-47b6-a777-1dce8024e327,2026-05-27 11:49:23,1,Worst Service Provider,0,12.12.3,12.12.3,,,UNCLEAR,,none,Unclear
 8e2f63e0-414d-4ff9-af80-04a467c2eaf4,2026-05-27 10:31:54,1,This application is a disaster. Worst application ever. this application does not show the can timings correctly and they did not improve it even after complaining multiple times,1,12.12.3,12.12.3,,,LATE,SUPPORT,during_pickup,Ops
 ad4675c7-f8c5-45d4-931b-2b39127f26e9,2026-05-27 06:34:17,1,worst app doesn't allow feedback,0,12.12.3,12.12.3,,,UNCLEAR,,none,Unclear
 80c64ba7-dbc7-4db8-a8e4-28ad02190295,2026-05-27 05:03:17,1,not giving real time tracking,0,12.12.3,12.12.3,,,ETA,,during_trip,Eng
@@ -1109,7 +1121,6 @@ Kanika",2019-04-29 07:11:47,SUPPORT,,none,Ops
 00648a16-511d-4cc0-b432-2e6f44492a20,2025-08-12 13:41:16,1,doesn't work,0,12.3,12.3,,,CRASH,,none,Eng
 ff1b649c-f4b1-450d-b6e2-e9bf4d2be441,2025-08-12 12:39:47,2,no provision for feedback on completed trips,0,12.3,12.3,,,OTHER,,none,Unclear
 b6155a88-9d82-421c-b43c-41d921a303f8,2025-08-12 12:27:13,1,very poor app,0,12.3,12.3,,,UNCLEAR,,none,Unclear
-a0134b5e-b276-4294-8bc7-1281eade9d46,2025-08-12 06:08:33,1,office Cab driver always saying they are not able to contact me via app. when they call me it says my number busy. I am receiving any missed call and I didn't block any number. My app is always up to date still facing the same issue allready reached to my company transport. still the same issue. it's difficult to coordinate with driver during pickup and drop off.,2,12.3,12.3,,,LATE,,during_pickup,Ops
 aadc849d-df39-4c1e-80cd-3b126de53120,2025-08-11 17:13:42,1,trash,0,12.3,12.3,,,UNCLEAR,,none,Unclear
 072a75d2-59b1-47a7-bcfd-1348f8ccbaed,2025-08-11 12:32:30,1,the notification never disappears until you destroy your phone. Uninstalling the app won't help.,0,12.3,12.3,,,NOTIF,CRASH,none,Eng
 1cbc8696-d26e-4b0f-a675-80d5a40bdbb4,2025-08-11 08:17:15,3,ok ok not cool,0,12.3,12.3,,,UNCLEAR,,none,Unclear
@@ -1444,7 +1455,6 @@ ea1bd84b-9267-4f93-85b7-57d6601d8313,2025-04-25 15:41:16,1,"very poor helpdesk s
 b42bb792-ef8e-4293-9805-887b6ee9f6fc,2025-04-25 04:56:01,1,"so many glitches with so much restrictions during the cab booking, driver can Mark you no show without any reason.",0,11.5.21,11.5.21,,,CRASH,BOOKING,none,Eng
 91220b7e-bb00-4bcf-9340-aa84b66dd694,2025-04-25 04:14:03,1,The driver never picks up the calls. what's the purpose of giving a calling button?,0,11.5.21,11.5.21,,,LATE,UI,during_pickup,Ops
 ca90152e-749c-4663-9114-6768295766c3,2025-04-25 03:47:39,1,faced a worst experience today. the app is not reflecting the arrival time properly and the cab driver will just mark u as no show inspite of the these issues. The customer care executive also will blame you for not being there in the pick up point even after explaining the issue faced with the app...,0,,,,,CRASH,ETA,none,Eng
-453da24f-afe0-4549-80e4-30dcc406dc4c,2025-04-24 23:55:27,1,my application shutdown suddenly please lookninto it,0,,,,,OTHER,,none,Unclear
 33f2f226-dd52-45c0-8b14-c26a4ac736c8,2025-04-24 09:37:04,1,not user friendly,0,11.5.21,11.5.21,,,UI,,none,Product
 6e3fdcd6-fabb-4078-90aa-01c269db7538,2025-04-24 08:48:23,1,Notifications and message not working..bhakwas app,0,11.5.21,11.5.21,"HI Nagaraj,
 Can we know what is the exact issue that you are facing, so that we can help you better.You can contact us any time at app@moveinsync.com . Or you can provide us your details so that we can contact you and resolve whatever the issue you are facing.",2017-04-26 14:04:36,NOTIF,CRASH,none,Eng
@@ -1807,13 +1817,3 @@ eb6bbf93-d18f-4dfe-9179-3a6dfaca2daa,2024-12-20 20:21:00,1,"Doesn't even log in,
 51cd9ed0-03d3-40c1-8736-782236aa4887,2024-12-18 13:51:24,1,Driver feedback option is not thete,0,11.5.15,11.5.15,,,LATE,,during_pickup,Ops
 b992bdeb-f0e7-44f9-9b3c-7756cc4b19dd,2024-12-18 04:52:24,2,It shows incorrect location even after updating geo location code still it shows incorrect location,0,11.5.15,11.5.15,,,ETA,,after_update,Eng
 50af37c5-2434-48bd-a3aa-8ed7626f1ba2,2024-12-18 03:44:50,1,Not able to login,1,11.5.15,11.5.15,,,LOGIN,,at_login,Eng
-e2a9e0c8-b530-40f7-a087-6b70648c3e09,2024-12-17 10:54:03,1,Very pathetic app,0,,,,,UNCLEAR,,none,Unclear
-12e15696-ed66-4472-8cd3-eb73c6c02740,2024-12-17 01:26:59,3,App is not working post recent update. Please fix it not able to access the app.,0,,,,,CRASH,LOGIN,after_update,Eng
-299f7f43-be0b-4948-a053-fa2c9e787b0c,2024-12-15 14:06:10,1,Wrost application in my life I feel regrate while using this app.i want to give only solution please delete this app from playstore,1,11.5.15,11.5.15,,,OTHER,,none,Unclear
-7553287f-454b-4537-912c-7ff537269285,2024-12-14 15:41:51,1,The app is buggy. Not even allowing me to register my number nor email as it won't send me the OTP. I have never rcvd one.,0,11.5.15,11.5.15,,,CRASH,LOGIN,none,Eng
-acafcc86-31b6-4ce0-8347-637271b3045e,2024-12-13 23:53:37,1,Bad app... No option to decline the review... Keeping you to give review everytime you use the service. So you will always get 1 star from me.,0,11.4.38,11.4.38,,,RATEPROMPT,REQUEST,after_ride,Product
-7f9f688b-5d13-4bd5-8ded-117375ef2575,2024-12-13 06:57:53,1,not able to edit my details,0,11.5.15,11.5.15,,,UNCLEAR,,none,Unclear
-041e6e22-8a2f-479e-88a7-2a46f24c937c,2024-12-13 04:55:24,1,Worst,0,11.5.14,11.5.14,,,UNCLEAR,,none,Unclear
-f0d02b65-8f0c-4810-b33f-4afeabe1f811,2024-12-11 05:20:06,1,"Features don't work correctly. Cancellation , tracking , ease of use can be improved.",0,11.5.14,11.5.14,,,CRASH,BOOKING,none,Eng
-2e4b6e3c-9a85-454b-9424-1b4da3d8c51f,2024-12-10 23:33:37,1,I want to rate this app as 0.,0,11.5.14,11.5.14,,,UNCLEAR,,none,Unclear
-842fa493-ab30-4a1c-a07b-434b7babe867,2024-12-10 15:17:50,1,Not working properly,0,5.2.5.3,5.2.5.3,,,CRASH,,none,Eng
